@@ -1,0 +1,30 @@
+
+# CLion / IntelliJ
+.idea/
+
+# CMake build directories
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+
+# Debug symbols
+*.pdb
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Visual Studio
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
